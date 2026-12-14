@@ -29,7 +29,7 @@ namespace anyrpc
 {
 
 #ifdef _MSC_VER
-int gettimeofday(struct timeval * tp, struct timezone * tzp);
+int gettimeofday(struct timeval * tp, struct timezone * /*tzp*/);
 #endif
 
 #if defined(__MINGW32__)
